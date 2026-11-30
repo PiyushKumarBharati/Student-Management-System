@@ -208,10 +208,6 @@ After studying and extending this project, the learner should be able to:
 
 Possible extensions include DTOs instead of exposing JPA entities directly, service-layer separation, stronger authentication and role-based authorization, safer CSRF configuration where applicable, integration tests using a dedicated test database, database migrations, and API documentation with OpenAPI/Swagger.
 
-## Academic Experiment Mapping
-
-This repository currently contains one integrated Student Management System application. It does not contain nine independently labelled experiment implementations. To satisfy a requirement for Experiments 1–9, add an `experiments/` directory or separate experiment folders only after confirming the actual experiment titles and implementing the corresponding work. Do not label features as completed experiments unless they match the prescribed lab questions.
-
 ## Maintainer
 
 Piyush Kumar Bharati — [GitHub profile](https://github.com/PiyushKumarBharati)
